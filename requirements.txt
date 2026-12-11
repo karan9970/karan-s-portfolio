@@ -1,0 +1,10 @@
+# This is a static web portfolio project
+# No backend dependencies required
+#
+# The portfolio uses:
+# - HTML5 for structure
+# - CSS3 for styling (Kali theme)
+# - Vanilla JavaScript (ES6+) for interactivity
+#
+# No Python packages or server-side dependencies needed
+# Simply open index.html in any modern web browser

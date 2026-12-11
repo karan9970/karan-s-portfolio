@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="kali">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Interactive Kali/XFCE-style desktop portfolio of an AI/ML engineer.">
+<title>AI/ML Engineer Portfolio | Kali Desktop</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<noscript><div class="noscript">This portfolio simulates a desktop and needs JavaScript. Résumé: <a href="./resume.pdf">resume.pdf</a></div></noscript>
+
+<main id="desktop" class="desktop" aria-label="Kali XFCE portfolio desktop">
+
+  <header class="panel" role="banner">
+    <div class="panel-left">
+      <button id="menu-btn" class="panel-btn" type="button" aria-expanded="false" aria-controls="app-menu">🐉 <span class="hide-sm">Applications</span></button>
+      <nav id="app-menu" class="app-menu" aria-label="Applications" hidden>
+        <button type="button" data-open="welcome">👋 Welcome</button>
+        <button type="button" data-open="about">📝 About_Me.txt</button>
+        <button type="button" data-open="projects">📁 Projects</button>
+        <button type="button" data-open="skills">📊 Skills_Monitor</button>
+        <button type="button" data-open="resume">📄 Resume.pdf</button>
+        <button type="button" data-open="review">✅ Review_Me</button>
+        <button type="button" data-open="contact">⚙️ Contact.sh</button>
+        <button type="button" data-open="terminal">⌨️ Terminal</button>
+        <hr>
+        <button type="button" id="menu-tour">🧭 Start 90-second tour</button>
+      </nav>
+    </div>
+    <div id="taskbar" class="taskbar" aria-label="Open windows"></div>
+    <div class="tray">
+      <button id="theme-btn" class="panel-btn" type="button" title="Switch wallpaper / theme" aria-label="Switch theme">🎨 <span class="hide-sm" id="theme-label">Kali Dark</span></button>
+      <span class="status-dot" title="Availability"></span>
+      <time id="clock" class="clock"></time>
+    </div>
+  </header>
+
+  <section id="icons" class="icons" aria-label="Desktop shortcuts">
+    <button class="icon" type="button" data-open="welcome"><span class="ico">👋</span><span>Welcome</span></button>
+    <button class="icon" type="button" data-open="about"><span class="ico">📝</span><span>About_Me.txt</span></button>
+    <button class="icon" type="button" data-open="projects"><span class="ico">📁</span><span>Projects</span></button>
+    <button class="icon" type="button" data-open="skills"><span class="ico">📊</span><span>Skills_Monitor</span></button>
+    <button class="icon" type="button" data-open="resume"><span class="ico">📄</span><span>Resume.pdf</span></button>
+    <button class="icon" type="button" data-open="review"><span class="ico">✅</span><span>Review_Me</span></button>
+    <button class="icon" type="button" data-open="contact"><span class="ico">⚙️</span><span>Contact.sh</span></button>
+    <button class="icon" type="button" data-open="terminal"><span class="ico term">$_</span><span>Terminal</span></button>
+  </section>
+
+  <section id="windows" class="windows" aria-label="Application windows"></section>
+
+  <nav class="dock" aria-label="Dock">
+    <button type="button" data-open="welcome" title="Welcome" aria-label="Open Welcome">👋</button>
+    <button type="button" data-open="projects" title="Projects" aria-label="Open Projects">📁</button>
+    <button type="button" data-open="skills" title="Skills" aria-label="Open Skills Monitor">📊</button>
+    <button type="button" data-open="resume" title="Résumé" aria-label="Open Résumé">📄</button>
+    <button type="button" data-open="review" title="Review" aria-label="Open Review workspace">✅</button>
+    <button type="button" data-open="terminal" title="Terminal" aria-label="Open Terminal">⌨️</button>
+    <button type="button" data-open="contact" title="Contact" aria-label="Open Contact">✉️</button>
+  </nav>
+
+  <aside id="tour" class="tour" role="dialog" aria-label="Guided tour" hidden>
+    <div class="tour-head"><strong id="tour-title">Guided tour</strong><span id="tour-step"></span></div>
+    <p id="tour-text"></p>
+    <div class="tour-bar"><i id="tour-progress"></i></div>
+    <div class="tour-actions">
+      <button type="button" id="tour-prev">Back</button>
+      <button type="button" id="tour-next" class="primary">Next</button>
+      <button type="button" id="tour-stop">End tour</button>
+    </div>
+  </aside>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <h2 id="modal-title"></h2>
+      <pre id="modal-body"></pre>
+      <div class="modal-actions"><button type="button" id="modal-copy" class="primary">Copy</button><button type="button" id="modal-close">Close</button></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</main>
+
+<script src="./app.js"></script>
+</body>
+</html>
